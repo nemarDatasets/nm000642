@@ -1,0 +1,70 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Yi, Ding": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.57760/sciencedb.35305",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/fnhum.2026.1750499",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000642",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000642",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "raw fNIRs data for in processing online rumors",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "98.41 MB (43 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from 42 healthy participants performing an online rumor recognition task, in which they judged the authenticity of labeled information items. The experiment used a block design with 16 information items, and data were acquired with an NIRx system at 760 and 850 nm. This copy is a BIDS-NIRS (SNIRF) conversion of the public Science Data Bank release.",
+  "methods_description": "Continuous-wave fNIRS was recorded with an NIRx device (760 and 850 nm wavelengths) while participants judged the authenticity of labeled information in a block design with 16 items. Only SNIRF recordings were converted to BIDS, with no filtering, resampling, or rescaling of signals. Optode positions were retained from the source files.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "online rumors"
+    },
+    {
+      "term": "misinformation"
+    },
+    {
+      "term": "authenticity judgment"
+    },
+    {
+      "term": "block design"
+    }
+  ],
+  "source_hash": "34193a82990e225449a6b26151ddc405b476e96bcb6436b264501639f688dfac"
+}
