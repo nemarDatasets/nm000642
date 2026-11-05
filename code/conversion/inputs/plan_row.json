@@ -1,0 +1,18 @@
+{
+ "id": "doi_10_57760_sciencedb_35305",
+ "cid": "doi:10.57760/sciencedb.35305",
+ "decision": "convert",
+ "reason": "",
+ "family": "snirf",
+ "fam_order": "1",
+ "hours": "17.75",
+ "participants": "42",
+ "format": "nirs; nirx; snirf",
+ "device": "NIRx",
+ "licence": "CC-BY-4.0",
+ "size_gb": "1.32",
+ "n_files": "559",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/doi/10.57760_sciencedb.35305",
+ "title": "raw fNIRs data for in processing online rumors"
+}

@@ -1,0 +1,31 @@
+[GeneralInfo]
+Version=2021.9.0-6-g14ef4a71
+Device ID=2238_0497_A
+Date=2024-01-01 18:41:08.346676
+Sources=8
+Detectors=8
+Sampling rate=10.172526041666666
+Amplitude details=100.0%, 100.0%, 100.0%, 100.0%, 100.0%, 100.0%, 100.0%, 100.0%
+triggers=[]
+
+[ExperimentNotes]
+experiment_name=
+experiment_subject=3900030
+experiment_subject_age=
+experiment_subject_gender=Male
+experiment_subject_contact_info=
+experiment_remarks=
+
+[DataStructure]
+Channel Mask="# 
+1     0     1     0     0     1     0     0
+1     1     0     1     0     0     1     0
+1     0     1     1     1     0     0     0
+0     0     0     1     1     0     0     0
+0     0     1     0     1     0     0     0
+1     0     0     0     0     1     1     1
+0     0     0     0     0     0     1     1
+0     0     0     0     0     1     0     1
+#"
+Channel indices=
+0-0, 0-2, 0-5, 1-0, 1-1, 1-3, 1-6, 2-0, 2-2, 2-3, 2-4, 3-3, 3-4, 4-2, 4-4, 5-0, 5-5, 5-6, 5-7, 6-6, 6-7, 7-5, 7-7
