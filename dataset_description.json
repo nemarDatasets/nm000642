@@ -1,5 +1,5 @@
 {
-  "Name": "raw fNIRs data for in processing online rumors",
+  "Name": "fNIRS during evaluation of online rumors in adults (Cheng et al. 2026)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",

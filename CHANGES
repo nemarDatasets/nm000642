@@ -1,3 +1,8 @@
+1.0.2
+  - sourcedata/doi_10.57760_sciencedb.35305/ unchanged (559 files).
+  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
+  - Name changed to "fNIRS during evaluation of online rumors in adults (Cheng et al. 2026)" (was "raw fNIRs data for in processing online rumors").
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (559 files, 1,321,738,958 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot 8f018278cb, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
