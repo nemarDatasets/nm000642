@@ -1,9 +1,42 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS during evaluation of online rumors in adults (Cheng et al. 2026)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 42 healthy adults who judged the authenticity of labeled online information (rumors) in a block design. It is a BIDS-NIRS (SNIRF) conversion of a public release of continuous-wave raw intensity data recorded at 760 and 850 nm. It supports investigation of authority reliance versus deliberative assessment during rumor processing.",
+  "methods_description": "fNIRS data were acquired with a NIRx system (760 and 850 nm wavelengths) while participants judged the authenticity of 16 information items presented in a block design. The associated paper reports 42 participants (19 females, 23 males; mean age 22.4 years, SD 2.59). Raw continuous-wave intensity SNIRF files were converted to BIDS-NIRS without filtering, resampling or rescaling. Optode positions stored in the source files were kept as they are. The coordinate frame is not stated in the files, so coordsystem.json uses Other; a census classified the positions as MNI/template 3D.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Yi, Ding": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "online rumors"
+    },
+    {
+      "term": "authority reliance"
+    },
+    {
+      "term": "deliberative assessment"
+    },
+    {
+      "term": "misinformation"
+    },
+    {
+      "term": "authenticity judgment"
+    },
+    {
+      "term": "decision making"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.57760/sciencedb.35305",
@@ -26,45 +59,32 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "raw fNIRs data for in processing online rumors",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "98.41 MB (43 files)"
+    "1.22 GB (471 files)"
   ],
   "formats": [
+    ".cfg",
+    ".hdr",
     ".json",
+    ".mat",
+    ".md",
+    ".nirs",
+    ".pdf",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tri",
+    ".tsv",
+    ".txt",
+    ".wl1",
+    ".wl2",
+    ".zip"
   ],
-  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from 42 healthy participants performing an online rumor recognition task, in which they judged the authenticity of labeled information items. The experiment used a block design with 16 information items, and data were acquired with an NIRx system at 760 and 850 nm. This copy is a BIDS-NIRS (SNIRF) conversion of the public Science Data Bank release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with an NIRx device (760 and 850 nm wavelengths) while participants judged the authenticity of labeled information in a block design with 16 items. Only SNIRF recordings were converted to BIDS, with no filtering, resampling, or rescaling of signals. Optode positions were retained from the source files.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "online rumors"
-    },
-    {
-      "term": "misinformation"
-    },
-    {
-      "term": "authenticity judgment"
-    },
-    {
-      "term": "block design"
-    }
-  ],
-  "source_hash": "34193a82990e225449a6b26151ddc405b476e96bcb6436b264501639f688dfac"
+  "source_hash": "e44a0b36a7c4b9931db92c6173c905fcb447d19e4c9bb75ceee1894feb3e3179"
 }
