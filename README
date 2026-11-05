@@ -1,0 +1,55 @@
+# raw fNIRs data for in processing online rumors
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+The fNIRs data was obtained during online rumors recognition. Participants were required to judge the authenticity of the labeled information. The experiment employed a block design, presenting a total of 16 information items (Block 1: 4 true information items, 4 false information items; Block 2: [...]
+
+## Source
+
+- Repository: doi (doi:10.57760/sciencedb.35305)
+- Dataset DOI: https://doi.org/10.57760/sciencedb.35305
+- URL: https://www.scidb.cn/detail?dataSetId=da6f0baa34364954b1b606a1a2668240
+- Creators (repository metadata): Yi, Ding
+- Publication year: 2026
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- Associated paper: doi:10.3389/fnhum.2026.1750499 (Authority reliance vs. deliberative assessment in processing online rumors: evidence from fNIRS) [paper link (confirmed, repo;title)]
+
+## Contents of this copy
+
+- Recordings converted: 42 of 42 selected (snirf files in the release); subjects: 42; total duration: 17.752 h.
+- fNIRS recording files found by the census, by format: {'snirf': 42, 'nirs': 42, 'nirx': 42}. Only the snirf files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'mat': 52, 'tri': 46, 'wl2': 46, 'wl1': 46, 'nirs': 46, 'hdr': 46, 'roh': 46, 'cfg': 1}. They stay available from the source repository.
+- Tasks (BIDS task labels): unknown.
+- Device (census): NIRx.
+- Wavelengths (census, nm): 760; 850.
+- Signal type (census): raw CW intensity (Homer .nirs d); raw CW intensity (NIRx .wl1/.wl2); raw CW intensity (SNIRF dataType 1).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 1932}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 42 converted subjects. The release has no per-subject demographic table, so only participant_id is given.
+- Paper text on participants (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "To ensure data integrity and experimental reliability, 42 participants (19 females, 23 males; mean age = 22.4 years, SD = 2.59 years) were recruited."
+- Paper text on mean age (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "To ensure data integrity and experimental reliability, 42 participants (19 females, 23 males; mean age = 22.4 years, SD = 2.59 years) were recruited."
+- Paper text on sex split (scope as stated in the paper, which may cover a subgroup or a larger sample than this release): "To ensure data integrity and experimental reliability, 42 participants (19 females, 23 males; mean age = 22.4 years, SD = 2.59 years) were recruited."
+- Census value, population: Healthy (source: paper (gold)).
+
+## Conversion
+
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 42 of 42 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+
+## Optode positions
+
+- Positions stored in the source files were kept as they are (dimensions seen: [3]). The coordinate frame is not stated in the files, so coordsystem.json says Other.
+- Census position class: (a) MNI / template 3D.
+
+## Events
+
+- 3360 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- Condition labels found by the census: 11; 22; 23; 24; 25; 32; 33; 34; 12; 13; 14; 15.
+
