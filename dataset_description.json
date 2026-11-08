@@ -25,5 +25,9 @@
       "URL": "https://www.scidb.cn/detail?dataSetId=da6f0baa34364954b1b606a1a2668240"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fnhum.2026.1750499)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fnhum.2026.1750499).",
+  "EthicsApprovals": [
+    "The study was approved by the Ethics Committee of the Institute of Neuroscience and Cognitive Psychology of Anhui Polytechnic University (AHPU-SEM-2021-002)",
+    "Ethics Committee of the Institute of Neuroscience and Cognitive Psychology of Anhui Polytechnic University (AHPU-SEM-2021-002)"
+  ]
 }

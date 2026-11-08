@@ -1,0 +1,323 @@
+{
+ "nm": "nm000642",
+ "written_utc": "2026-11-08T17:01:47Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000642",
+  "branch": "main",
+  "sha": "af97d2cb114035d6e65227d8223febdb7917eb35",
+  "commit_date": "2026-11-05T15:27:56+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:49:00Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 0,
+  "doi": "10.3389/fnhum.2026.1750499",
+  "title": "Authority reliance vs. deliberative assessment in processing online rumors: evidence from fNIRS",
+  "source_kind": "deposit sourcedata/paper copy (PDF)",
+  "source_url": "https://public-pages-files-2025.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1750499/pdf",
+  "indexed_text": "text/nm000642__0.txt",
+  "kind": "paper",
+  "first_author": "Shuhua Cheng",
+  "year": 2026,
+  "licence_of_this_copy": "CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.",
+  "plain_text": "text/nm000642.txt",
+  "meta": "text/nm000642.meta.json"
+ },
+ "association": {
+  "verdict": "confirmed",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "paper: data included in the article/supplementary material (no repository named); the Science Data Bank record (creator Yi Ding, corresponding author) holds the raw fNIRS data of the online-rumor task",
+    "deposit": "ReferencesAndLinks https://doi.org/10.57760/sciencedb.35305 and doi 10.3389/fnhum.2026.1750499",
+    "quote": "The fNIRs data was obtained during online rumors recognition. Participants were required to judge the authenticity of the labeled information.",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.57760%2Fsciencedb.35305 [repository record (DataCite / repository API); paper doi:10.57760/sciencedb.35305; record > description (Abstract), paragraph 4 of text/nm000642__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "42 participants recruited (19 female, 23 male)",
+    "deposit": "42 sub-* folders, 42 recordings",
+    "quote": "42 participants (19 females, 23 males; mean age = 22.4 years, SD = 2.59 years) were recruited",
+    "location": "page 3",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1750499/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnhum.2026.1750499; page 3, paragraph 17 of text/nm000642__0.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "judging the authenticity of fact-checker-labelled information (block design, 5 s presentation)",
+    "deposit": "TaskName unknown; README: online rumors recognition, block design with 16 information items"
+   },
+   {
+    "what": "device",
+    "paper": "NIRSport 2, 8 sources, 8 detectors, 23 channels, 30 mm, 10.17 Hz",
+    "deposit": "NIRx NIRSport 2, 8 sources, 8 detectors, 23 pairs, 760/850 nm, 10.1725 Hz",
+    "quote": "The system configuration consisted of 8 light sources and 8 detectors, forming a total of 23 effective measurement channels.",
+    "location": "page 4",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1750499/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnhum.2026.1750499; page 4, paragraph 23 of text/nm000642__0.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Cheng S, Yang X, Ding Y (Ding Y corresponding author)",
+    "deposit": "Authors: Yi, Ding (Science Data Bank creator)"
+   },
+   {
+    "what": "dates",
+    "paper": "[withheld by the privacy screen]",
+    "deposit": "Science Data Bank 2026, version V1"
+   }
+  ],
+  "note": "N, task, device and montage match the release; the data creator is the paper's corresponding author."
+ },
+ "fields": [
+  {
+   "fact": "device.make",
+   "deposit": {
+    "value": "NIRx Medizintechnik GmbH",
+    "file": "sub-p001/nirs/sub-p001_task-unknown_nirs.json (Manufacturer; 1 distinct value(s) over 42 sidecars)"
+   },
+   "paper": {
+    "value": "Nanjing Jian Chuang Technology Co., Ltd. (as stated)",
+    "quote": "The study employed the NIRSport 2 near-infrared spectroscopy (NIRS) brain functional imaging system (Nanjing Jian Chuang Technology Co., Ltd., China)",
+    "location": "page 4",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1750499/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnhum.2026.1750499; page 4, paragraph 22 of text/nm000642__0.txt]"
+   },
+   "verdict": "disagree",
+   "note": "the paper names a Chinese company (probably the distributor) for the NIRSport 2, which is an NIRx device; the file headers give NIRx Medizintechnik GmbH"
+  },
+  {
+   "fact": "device.model",
+   "deposit": null,
+   "paper": {
+    "value": "NIRSport 2",
+    "quote": "The study employed the NIRSport 2 near-infrared spectroscopy (NIRS) brain functional imaging system",
+    "location": "page 4",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1750499/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnhum.2026.1750499; page 4, paragraph 22 of text/nm000642__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.sampling_rate_hz",
+   "deposit": {
+    "value": 10.1725,
+    "file": "sub-p001/nirs/sub-p001_task-unknown_nirs.json (SamplingFrequency; 1 distinct value(s) over 42 sidecars)"
+   },
+   "paper": {
+    "value": 10.17,
+    "quote": "The sampling fre quency was set at 10.17 Hz.",
+    "location": "page 4",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1750499/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnhum.2026.1750499; page 4, paragraph 23 of text/nm000642__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.system",
+   "deposit": {
+    "value": "Other (mm)",
+    "file": "sub-p001/nirs/sub-p001_coordsystem.json (NIRSCoordinateSystem / Units)"
+   },
+   "paper": {
+    "value": "10-20",
+    "quote": "The probe array was positioned according to the international 10–20 EEG placement system.",
+    "location": "page 4",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1750499/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnhum.2026.1750499; page 4, paragraph 23 of text/nm000642__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.anchors_10_20",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "Fpz"
+    ],
+    "quote": "a detector in the central column was fixed at the Fpz point, serving as the reference landmark",
+    "location": "page 4",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1750499/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnhum.2026.1750499; page 4, paragraph 23 of text/nm000642__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.holder",
+   "deposit": null,
+   "paper": {
+    "value": "head cap",
+    "quote": "Prior to the formal experiment, each participant wore the head cap",
+    "location": "page 5",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1750499/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnhum.2026.1750499; page 5, paragraph 24 of text/nm000642__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.n_sources",
+   "deposit": {
+    "value": 8,
+    "file": "sub-p001/nirs/sub-p001_task-unknown_nirs.json (NIRSSourceOptodeCount; 1 distinct value(s) over 42 sidecars)"
+   },
+   "paper": {
+    "value": 8,
+    "quote": "The system configuration consisted of 8 light sources and 8 detectors, forming a total of 23 effective measurement channels.",
+    "location": "page 4",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1750499/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnhum.2026.1750499; page 4, paragraph 23 of text/nm000642__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_detectors",
+   "deposit": {
+    "value": 8,
+    "file": "sub-p001/nirs/sub-p001_task-unknown_nirs.json (NIRSDetectorOptodeCount; 1 distinct value(s) over 42 sidecars)"
+   },
+   "paper": {
+    "value": 8,
+    "quote": "The system configuration consisted of 8 light sources and 8 detectors, forming a total of 23 effective measurement channels.",
+    "location": "page 4",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1750499/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnhum.2026.1750499; page 4, paragraph 23 of text/nm000642__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_channels",
+   "deposit": {
+    "value": 23,
+    "file": "sub-p001/nirs/sub-p001_task-unknown_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
+   },
+   "paper": {
+    "value": 23,
+    "quote": "The system configuration consisted of 8 light sources and 8 detectors, forming a total of 23 effective measurement channels.",
+    "location": "page 4",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1750499/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnhum.2026.1750499; page 4, paragraph 23 of text/nm000642__0.txt]"
+   },
+   "verdict": "agree",
+   "note": "17 channels in three ROIs were analysed (6 excluded as irrelevant)"
+  },
+  {
+   "fact": "placement.sd_distance_mm",
+   "deposit": null,
+   "paper": {
+    "value": 30,
+    "quote": "The distance between the light sources and detectors was strictly controlled at 30 mm",
+    "location": "page 4",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1750499/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnhum.2026.1750499; page 4, paragraph 23 of text/nm000642__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "bilateral prefrontal cortex"
+    ],
+    "quote": "The entire probe array symmetrically covered the bilateral prefrontal regions",
+    "location": "page 4",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1750499/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnhum.2026.1750499; page 4, paragraph 23 of text/nm000642__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "channels assigned to frontopolar (BA10), orbitofrontal (BA11), dorsolateral prefrontal (BA9/46) and BA8 areas (Table 1, MNI coordinates)"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 42,
+    "file": "sub-* folders (42); participants.tsv rows 42"
+   },
+   "paper": {
+    "value": 42,
+    "quote": "42 participants (19 females, 23 males; mean age = 22.4 years, SD = 2.59 years) were recruited",
+    "location": "page 3",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1750499/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnhum.2026.1750499; page 3, paragraph 17 of text/nm000642__0.txt]"
+   },
+   "verdict": "agree",
+   "note": "power analysis target 36; 42 recruited; no exclusions reported; the release holds 42 subjects. A separate pre-experiment rated the materials with 111 students (no fNIRS)."
+  },
+  {
+   "fact": "participants.age_mean",
+   "deposit": null,
+   "paper": {
+    "value": 22.4,
+    "quote": "42 participants (19 females, 23 males; mean age = 22.4 years, SD = 2.59 years) were recruited",
+    "location": "page 3",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1750499/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnhum.2026.1750499; page 3, paragraph 17 of text/nm000642__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_sd",
+   "deposit": null,
+   "paper": {
+    "value": 2.59,
+    "quote": "42 participants (19 females, 23 males; mean age = 22.4 years, SD = 2.59 years) were recruited",
+    "location": "page 3",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1750499/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnhum.2026.1750499; page 3, paragraph 17 of text/nm000642__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_unit",
+   "deposit": null,
+   "paper": {
+    "value": "years",
+    "quote": "42 participants (19 females, 23 males; mean age = 22.4 years, SD = 2.59 years) were recruited",
+    "location": "page 3",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1750499/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnhum.2026.1750499; page 3, paragraph 17 of text/nm000642__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "adults",
+    "quote": "The subjects were undergraduate or graduate students",
+    "location": "page 3",
+    "source": "https://public-pages-files-2025.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1750499/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnhum.2026.1750499; page 3, paragraph 17 of text/nm000642__0.txt]"
+   },
+   "verdict": "fill"
+  }
+ ],
+ "ethics": {
+  "committee": {
+   "value": "Ethics Committee of the Institute of Neuroscience and Cognitive Psychology of Anhui Polytechnic University",
+   "quote": "The study was approved by the Ethics Committee of the Institute of Neuroscience and Cognitive Psychology of Anhui Polytechnic University (AHPU-SEM-2021-002)",
+   "location": "page 3",
+   "source": "https://public-pages-files-2025.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1750499/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnhum.2026.1750499; page 3, paragraph 16 of text/nm000642__0.txt]"
+  },
+  "protocol_number": {
+   "value": "AHPU-SEM-2021-002",
+   "quote": "Ethics Committee of the Institute of Neuroscience and Cognitive Psychology of Anhui Polytechnic University (AHPU-SEM-2021-002)",
+   "location": "page 3",
+   "source": "https://public-pages-files-2025.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1750499/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnhum.2026.1750499; page 3, paragraph 16 of text/nm000642__0.txt]"
+  },
+  "consent": {
+   "value": "written informed consent",
+   "quote": "The participants provided their written informed consent to participate in this study.",
+   "location": "page 14",
+   "source": "https://public-pages-files-2025.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1750499/pdf [deposit sourcedata/paper copy (PDF); paper doi:10.3389/fnhum.2026.1750499; page 14, paragraph 75 of text/nm000642__0.txt]"
+  }
+ },
+ "name_check": {
+  "name": "fNIRS during evaluation of online rumors in adults (Cheng et al. 2026)",
+  "parsed": {
+   "surname": "Cheng",
+   "year": 2026
+  },
+  "document_first_author": "Shuhua Cheng",
+  "document_year": 2026,
+  "mismatches": []
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [
+   "$.association.evidence[5].paper"
+  ],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "descriptive",
+   "why": "custom/relative placement: short description from the facts-lane placement facts"
+  },
+  "cap_rule": "no cap manufacturer/model named"
+ }
+}
