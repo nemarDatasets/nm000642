@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "fNIRS during evaluation of online rumors in adults (Cheng et al. 2026)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 42 healthy adults who judged the authenticity of labeled online information (rumors) in a block design. It is a BIDS-NIRS (SNIRF) conversion of a public release of continuous-wave raw intensity data recorded at 760 and 850 nm. It supports investigation of authority reliance versus deliberative assessment during rumor processing.",
-  "methods_description": "fNIRS data were acquired with a NIRx system (760 and 850 nm wavelengths) while participants judged the authenticity of 16 information items presented in a block design. The associated paper reports 42 participants (19 females, 23 males; mean age 22.4 years, SD 2.59). Raw continuous-wave intensity SNIRF files were converted to BIDS-NIRS without filtering, resampling or rescaling. Optode positions stored in the source files were kept as they are. The coordinate frame is not stated in the files, so coordsystem.json uses Other; a census classified the positions as MNI/template 3D.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 42 healthy adults who judged the authenticity of fact-checker-labelled online information (rumors) in a block design. Data were acquired with a NIRSport 2 system (8 sources, 8 detectors, 23 channels, 760/850 nm) over bilateral prefrontal cortex. This is a BIDS-NIRS (SNIRF) conversion of the public Science Data Bank release, accompanying a study of authority reliance versus deliberative assessment in processing online rumors.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRSport 2 (8 sources, 8 detectors, 23 channels, 30 mm source-detector distance, about 10.17 Hz, 760 and 850 nm) using a 10-20 based montage referenced to Fpz over bilateral prefrontal cortex. Participants judged the authenticity of labelled information items in a block design with 5 s stimulus presentation.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,27 +14,40 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "online rumors"
-    },
-    {
-      "term": "authority reliance"
-    },
-    {
-      "term": "deliberative assessment"
     },
     {
       "term": "misinformation"
     },
     {
-      "term": "authenticity judgment"
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "decision making"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "authority reliance"
+    },
+    {
+      "term": "Judgment",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007600"
+    },
+    {
+      "term": "deliberative assessment"
+    },
+    {
+      "term": "fact-checking"
+    },
+    {
+      "term": "block design"
+    },
+    {
+      "term": "healthy adults"
     }
   ],
   "related_identifiers": [
@@ -86,5 +99,5 @@
     ".wl2",
     ".zip"
   ],
-  "source_hash": "e44a0b36a7c4b9931db92c6173c905fcb447d19e4c9bb75ceee1894feb3e3179"
+  "source_hash": "c377ceefc79be27b57733f9af048185935e45a11abf16cd2e10e672ef2de06ea"
 }
