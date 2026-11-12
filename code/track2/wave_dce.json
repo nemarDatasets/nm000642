@@ -1,6 +1,77 @@
 {
  "base": "206f7f59ae545340c542f1a911e28e9be724210a",
  "code_version": "98717598feb75b98ef068f429cfc7b87bd52681b manifest_sha256=d8a1dd883f45b2f056c84eecfab0f274bf1e616b547d64e726fb4faaeee8630e",
+ "followups": [
+  {
+   "base": "6037419fba0f339614b020a67020c7b0f5f445f9",
+   "code_version": "dbb9be6aa28cdee0652d05c4766d52027fec9731 manifest_sha256=4c296401339923f537ff119dcdd311b0abc12c0e28631a5e483c8828e236731e",
+   "inputs": {
+    "C": {
+     "base": "6037419fba0f339614b020a67020c7b0f5f445f9",
+     "json_sha256": "0b56c919e66e392e7be5a6c8c63211e9741875558b4ed0970188c90508c06bc0",
+     "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000642.json",
+     "ready_sha256": "d42869570875d765e37c5aed27495bc8a03d0eff1d1e8be8b6c69f8cdb0892dc"
+    }
+   },
+   "payloads_added": [
+    "C"
+   ],
+   "payloads_refused": {
+    "D": "already added by an earlier wave DCE commit (code/track2/wave_dce.json lists it): never added again"
+   },
+   "payloads_skipped": {},
+   "record_sha256_before": "df3daa076e5bab78c0b710464e44183ebcff0870babdcf700a04869f360eeb24",
+   "results": {
+    "C": {
+     "codes_added": 16,
+     "column": "trial_type",
+     "evidence": [
+      {
+       "code": "*",
+       "finding": "event_codes status not_stated; mapped 0; papers: 10.3389/fnhum.2026.1750499 (deposit_txt); 10.57760/sciencedb.35305 (oa_html)",
+       "quote": "",
+       "source": "audit317/paper_montage_1111/evidence/nm000642.json (paper round, miner E1)"
+      }
+     ],
+     "existing_differs": 0,
+     "files_changed": [
+      "task-unknown_events.json"
+     ],
+     "n_levels": 16,
+     "payload_base": "6037419fba0f339614b020a67020c7b0f5f445f9",
+     "per_file": [
+      {
+       "codes_added": 16,
+       "file": "task-unknown_events.json",
+       "how": "Levels added"
+      }
+     ],
+     "status": "added",
+     "unmapped": [
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "32",
+      "33",
+      "34"
+     ]
+    }
+   },
+   "rule": "additions only, the rules of the first wave DCE commit; only payload kinds that this record does not list as added (payloads_added of the first commit and of every earlier follow-up entry); a kind already added is refused, never added again or overwritten",
+   "wave": "DCE2",
+   "written_by": "fnirs_bids.track2_dce build-dce --followup (private NEMAR enrichment, Track 2 wave DCE follow-up)"
+  }
+ ],
  "inputs": {
   "D": {
    "base_commit": "206f7f59ae545340c542f1a911e28e9be724210a",

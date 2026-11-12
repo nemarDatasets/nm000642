@@ -8,7 +8,25 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
+    "Levels": {
+      "11": "meaning not stated in the source",
+      "12": "meaning not stated in the source",
+      "13": "meaning not stated in the source",
+      "14": "meaning not stated in the source",
+      "15": "meaning not stated in the source",
+      "16": "meaning not stated in the source",
+      "17": "meaning not stated in the source",
+      "18": "meaning not stated in the source",
+      "21": "meaning not stated in the source",
+      "22": "meaning not stated in the source",
+      "23": "meaning not stated in the source",
+      "24": "meaning not stated in the source",
+      "25": "meaning not stated in the source",
+      "32": "meaning not stated in the source",
+      "33": "meaning not stated in the source",
+      "34": "meaning not stated in the source"
+    }
   },
   "value": {
     "Description": "Stimulus amplitude / marker value as stored in the source file"
