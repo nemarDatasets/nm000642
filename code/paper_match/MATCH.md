@@ -2,7 +2,7 @@
 
 - Paper: Shuhua Cheng (first author) (2026). Authority reliance vs. deliberative assessment in processing online rumors: evidence from fNIRS. Frontiers in Human Neuroscience. https://doi.org/10.3389/fnhum.2026.1750499
 - Association: confirmed (data statement: paper: data included in the article/supplementary material (no repository named); the Science Data Bank record (creator Yi Ding, corresponding a [...]; N: 42 participants recruited (19 female, 23 male) / deposit 42 sub-* folders, 42 recordings; task: judging the authenticity of fact-checker-labelled information (block design, 5 s presentation) / deposit TaskName unknown; README: online rumors recogniti [...]; device: NIRSport 2, 8 sources, 8 detectors, 23 channels, 30 mm, 10.17 Hz / deposit NIRx NIRSport 2, 8 sources, 8 detectors, 23 pairs, 760/850 nm, 10.1725 Hz; authors: Cheng S, Yang X, Ding Y (Ding Y corresponding author) / deposit Authors: Yi, Ding (Science Data Bank creator)).
-- Match made by the facts lane against commit af97d2cb114035d6e65227d8223febdb7917eb35; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit af97d2cb1140 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
