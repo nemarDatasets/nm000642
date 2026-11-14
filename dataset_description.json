@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS during evaluation of online rumors in adults (Cheng et al. 2026)",
+  "Name": "fNIRS responses while judging the authenticity of online rumors with fact-checker labels in adults (Cheng et al. 2026)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -15,7 +15,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "8f018278cb",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets/nm000642/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
   ],
@@ -29,5 +29,11 @@
   "EthicsApprovals": [
     "The study was approved by the Ethics Committee of the Institute of Neuroscience and Cognitive Psychology of Anhui Polytechnic University (AHPU-SEM-2021-002)",
     "Ethics Committee of the Institute of Neuroscience and Cognitive Psychology of Anhui Polytechnic University (AHPU-SEM-2021-002)"
+  ],
+  "Funding": [
+    "National Social Science Fund of China (24BGL148)",
+    "Anhui Provincial Natural Science Foundation (No. 2308085MG228)",
+    "Humanities and Social Science Fund of Ministry of Education of China (No.23YJC630032)",
+    "Scientific Research Project of Anhui Universities (No. 2022AH010060, 2023AH030023)"
   ]
 }

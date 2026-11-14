@@ -1,4 +1,6 @@
-# fNIRS during evaluation of online rumors in adults (Cheng et al. 2026)
+# fNIRS responses while judging the authenticity of online rumors with fact-checker labels in adults (Cheng et al. 2026)
+
+[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.3389%2Ffnhum.2026.1750499-blue)](https://doi.org/10.3389/fnhum.2026.1750499)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 

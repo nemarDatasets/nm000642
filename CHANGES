@@ -1,3 +1,9 @@
+1.0.8
+  - Name changed to "fNIRS responses while judging the authenticity of online rumors with fact-checker labels in adults (Cheng et al. 2026)" (was "fNIRS during evaluation of online rumors in adults (Cheng et al. 2026)"); README title updated to match
+  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
+  - Funding added: funders and grant numbers as printed in the associated paper (doi:10.3389/fnhum.2026.1750499)
+
 1.0.7
   - In 1 document under sourcedata/, document-author properties that named persons who are not listed authors were replaced by the neutral placeholder "anonymized" (or "anon" where the field is too short for it); all other content is unchanged.
 
