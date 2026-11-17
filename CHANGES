@@ -1,3 +1,6 @@
+1.0.9
+  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+
 1.0.8
   - Name changed to "fNIRS responses while judging the authenticity of online rumors with fact-checker labels in adults (Cheng et al. 2026)" (was "fNIRS during evaluation of online rumors in adults (Cheng et al. 2026)"); README title updated to match
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
