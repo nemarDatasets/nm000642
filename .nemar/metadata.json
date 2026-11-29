@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "raw fNIRs data for in processing online rumors",
-  "description": "This dataset contains raw functional near-infrared spectroscopy (fNIRS) recordings from 42 healthy adults who judged the authenticity of online rumors that carried fact-checker labels. A block design presented true and false information items, and data were acquired with a NIRSport 2 system (760/850 nm, 8 sources, 8 detectors, 23 channels) over bilateral prefrontal cortex. The data are a BIDS-NIRS (SNIRF) conversion of a public Science Data Bank release and accompany a study of authority reliance versus deliberative assessment in rumor processing.",
-  "methods_description": "fNIRS was recorded with a NIRSport 2 system (8 sources, 8 detectors, 23 channels, 30 mm separation, 760/850 nm, about 10.17 Hz) placed over bilateral prefrontal cortex according to the 10-20 system with reference to Fpz. Participants judged the authenticity of fact-checker-labelled information in a block design, with each item presented for 5 s. Note: the deposit lists the manufacturer as NIRx Medizintechnik GmbH, whereas the associated paper names Nanjing Jian Chuang Technology Co., Ltd.; the data were kept as deposited.",
+  "description": "This dataset contains raw continuous-wave fNIRS recordings from 42 healthy adults who judged the authenticity of online rumors carrying fact-checker labels. A block design presented 16 information items, true and false, while prefrontal cortex activity was recorded with an NIRx NIRSport 2 (8 sources, 8 detectors, 23 channels, 760/850 nm). The data are converted to BIDS-NIRS (SNIRF) and support research on authority reliance versus deliberative assessment in rumor processing.",
+  "methods_description": "fNIRS was recorded with an NIRSport 2 system (8 sources, 8 detectors, 23 channels, 30 mm source-detector distance, about 10.17 Hz sampling, 760/850 nm) over bilateral prefrontal cortex using a 10-20 based montage referenced to Fpz. Participants judged the authenticity of fact-checker-labelled information in a block design with 5 s stimulus presentation. Note: the deposit lists the device manufacturer as NIRx, whereas the associated paper names Nanjing Jian Chuang Technology Co., Ltd.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -12,6 +12,9 @@
   "keywords": [
     {
       "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "online rumors"
@@ -26,21 +29,16 @@
       "term": "prefrontal cortex"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "decision making"
     },
     {
+      "term": "BIDS"
+    },
+    {
+      "term": "rumor judgment"
+    },
+    {
       "term": "authority reliance"
-    },
-    {
-      "term": "deliberative assessment"
-    },
-    {
-      "term": "rumor authenticity judgment"
     }
   ],
   "related_identifiers": [
@@ -117,5 +115,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "03d9ed44fc2faf387b5b06e5004dc391b493df5878e4d105235dd8dee1e603ae"
+  "source_hash": "304461fc6910e6fa4b4d865fefaaec849dcd7a7dc12180e9fd1367b0fe9a183b"
 }
