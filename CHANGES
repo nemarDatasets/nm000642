@@ -1,3 +1,7 @@
+1.0.14 2026-11-29
+  - README title set to the dataset Name "raw fNIRs data for in processing online rumors" (it was "fNIRS responses while judging the authenticity of online rumors with fact-checker labels in adults (Cheng et al. 2026)").
+  - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
+
 1.0.13 2026-11-29
   - SNIRF metadata scrubbed in 88 BIDS recording(s): MeasurementDate set to 1 January of the recording year (88 tag(s) over tree and archives). Signal data unchanged.
   - NIRx header/info files: Date set to 1 January of the recording year in 46 file(s) (time of day kept).
