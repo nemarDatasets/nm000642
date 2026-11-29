@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "raw fNIRs data for in processing online rumors",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 42 healthy adults who judged the authenticity of online information carrying fact-checker labels (raw fNIRS data for processing online rumors). A block design presented true and false items while hemodynamic activity over bilateral prefrontal cortex was recorded with an NIRSport 2 system (8 sources, 8 detectors, 23 channels, 760/850 nm). The data are a BIDS-NIRS (SNIRF) conversion of a public Science Data Bank release (depositor/creator: Ding Yi). The associated paper (Cheng S, Yang X, Ding Y; Frontiers in Human Neuroscience, 2026) examines authority reliance versus deliberative assessment in rumor processing.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRSport 2 (8 sources, 8 detectors, 23 channels, 30 mm separation, about 10.17 Hz, wavelengths 760 and 850 nm) using a montage over bilateral prefrontal cortex based on the 10-20 system. Participants judged the authenticity of fact-checker-labelled information in a block design with 5 s presentations.",
+  "description": "This dataset contains raw continuous-wave fNIRS recordings from 42 healthy adults who judged the authenticity of online rumors carrying fact-checker labels. A block design presented true and false information items while prefrontal cortex activity was recorded with a NIRx NIRSport 2 system (8 sources, 8 detectors, 23 channels, 760/850 nm). The data are a BIDS-NIRS (SNIRF) conversion of a public Science Data Bank release (creator: Ding Yi) and support the study of authority reliance versus deliberative assessment in rumor processing. The associated paper (Cheng S, Yang X, Ding Y; Frontiers in Human Neuroscience, 2026) describes the study; its authors are not all listed as creators of the original data deposit.",
+  "methods_description": "fNIRS was recorded with a NIRSport 2 (8 sources, 8 detectors, 23 channels, 30 mm source-detector distance, about 10.17 Hz, wavelengths 760 and 850 nm). Probes were placed over bilateral prefrontal cortex according to the 10-20 system with reference to Fpz. Participants judged the authenticity of fact-checker-labelled information in a block design, with each item presented for 5 s.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,28 +14,29 @@
       "term": "fNIRS"
     },
     {
-      "term": "online rumors"
+      "term": "NIRS"
     },
     {
-      "term": "misinformation"
+      "term": "SNIRF"
+    },
+    {
+      "term": "BIDS"
+    },
+    {
+      "term": "online rumors"
     },
     {
       "term": "fact-checking"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "prefrontal cortex"
     },
     {
-      "term": "Judgment",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007600"
+      "term": "misinformation"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "subject_scheme": "MeSH"
     }
   ],
   "related_identifiers": [
@@ -76,6 +77,14 @@
     {
       "funder_name": "Scientific Research Project of Anhui Universities",
       "award_number": "2022AH010060, 2023AH030023"
+    },
+    {
+      "funder_name": "Scientific Research Project of Anhui Universities",
+      "award_number": "2022AH010060"
+    },
+    {
+      "funder_name": "Scientific Research Project of Anhui Universities",
+      "award_number": "2023AH030023"
     }
   ],
   "resource_type_general": "Dataset",
@@ -93,8 +102,6 @@
     ".mat",
     ".md",
     ".nirs",
-    ".pdf",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -106,5 +113,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "d9ffbce39357847b12645a309f5fc8b46450d9e780889f3c52f0e85d546f68ba"
+  "source_hash": "03d9ed44fc2faf387b5b06e5004dc391b493df5878e4d105235dd8dee1e603ae"
 }
