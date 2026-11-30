@@ -41,7 +41,7 @@ The fNIRs data was obtained during online rumors recognition. Participants were 
 
 ## Conversion
 
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate set to 1 January of the recording year (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 42 of 42 converted files open with mne.io.read_raw_snirf (MNE-Python).
@@ -62,14 +62,13 @@ The fNIRs data was obtained during online rumors recognition. Participants were 
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 1 outlier recordings.
-- sourcedata/paper/10.3389_fnhum.2026.1750499.pdf: open-access PDF of the paper (CC-BY).
 
 ## Paper and verification
 
 - Paper: Shuhua Cheng (first author) (2026). Authority reliance vs. deliberative assessment in processing online rumors: evidence from fNIRS. Frontiers in Human Neuroscience. https://doi.org/10.3389/fnhum.2026.1750499
 - Association with this dataset: confirmed (data statement: paper: data included in the article/supplementary material (no repository named); the Science Data Bank record (creator Yi Ding, corresponding a [...]; N: 42 participants recruited (19 female, 23 male) / deposit 42 sub-* folders, 42 recordings; task: judging the authenticity of fact-checker-labelled information (block design, 5 s presentation) / deposit TaskName unknown; README: online rumors recogniti [...]; device: NIRSport 2, 8 sources, 8 detectors, 23 channels, 30 mm, 10.17 Hz / deposit NIRx NIRSport 2, 8 sources, 8 detectors, 23 pairs, 760/850 nm, 10.1725 Hz; authors: Cheng S, Yang X, Ding Y (Ding Y corresponding author) / deposit Authors: Yi, Ding (Science Data Bank creator)).
-- Checked against this deposit at commit af97d2cb1140 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.3389_fnhum.2026.1750499.pdf, sourcedata/paper/10.3389_fnhum.2026.1750499.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
+- Checked against the files of this deposit (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Copy in this deposit: sourcedata/paper/10.3389_fnhum.2026.1750499.txt (plain text of the paper; CC-BY; see sourcedata/paper/LICENSE.txt).
 - Agrees (5): device.sampling_rate_hz (10.17); placement.n_sources (8); placement.n_detectors (8); placement.n_channels (23); participants.n (42).
 - Filled in from the paper (3): ManufacturersModelName = NIRSport 2 in *_nirs.json (42 files) (doi:10.3389/fnhum.2026.1750499, page 4, paragraph 22); NIRSPlacementScheme = montage according to the 10-20 system, with reference to Fpz, over bilateral prefrontal cortex (see README) in *_nirs.json (42 files) (doi:10.3389/fnhum.2026.1750499, page 4, paragraph 23; rule: descriptive); EthicsApprovals = The study was approved by the Ethics Committee of the Institute of Neuroscience and Cognitive Psychology of Anhui Polyte [...] in dataset_description.json (doi:10.3389/fnhum.2026.1750499, page 3, paragraph 16).
 - Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (7): placement.holder (head cap); placement.sd_distance_mm (30); placement.regions (bilateral prefrontal cortex); participants.age_mean (22.4); participants.age_sd (2.59); participants.age_unit (years); participants.population (adults).

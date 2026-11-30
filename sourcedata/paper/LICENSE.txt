@@ -1,9 +1,9 @@
 Paper: Authority reliance vs. deliberative assessment in processing online rumors: evidence from fNIRS
 DOI: https://doi.org/10.3389/fnhum.2026.1750499
 Journal / year: Frontiers in Human Neuroscience 2026
-File: 10.3389_fnhum.2026.1750499.pdf (sha256 71de313d72017df29dd0fab69735d651d220cc0fded04f4605593bf906f20604, 736866 bytes)
+File: 10.3389_fnhum.2026.1750499.txt (plain text of the paper; the PDF itself is not included)
 Downloaded from: https://public-pages-files-2025.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1750499/pdf (final URL https://public-pages-files-2025.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2026.1750499/pdf)
 Version: publishedVersion
 Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
 Source of the licence statement: OpenAlex work https://openalex.org/W7131255557 location https://doi.org/10.3389/fnhum.2026.1750499 field "license" = 'cc-by'; retrieved 2026-11-05T11:16:26Z.
-The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.
+The PDF is not included; only its plain text is. Please cite the paper; the licence terms above apply to this file.
