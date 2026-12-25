@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Re-run the BIDS conversion of doi_10_57760_sciencedb_35305 from a local copy of the original release (converter commit 8f018278cb).
+# Record of the commands used for the BIDS conversion; not runnable from this copy alone, see code/README.
+# Written to re-run the BIDS conversion of doi_10_57760_sciencedb_35305 from a local copy of the original release (converter commit 8f018278cb).
 # usage: bash code/conversion/run.sh <deposit root (this dataset)> <new output dir> <original release dir> [work dir]
 # Needs python 3.12 with code/conversion/requirements.txt. The converter reads the census record of the release
 # (code/conversion/inputs/); reproduce.py points it at the original release dir instead of the recorded path

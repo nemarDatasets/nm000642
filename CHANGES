@@ -1,3 +1,8 @@
+1.0.18	2026-12-25
+  - Privacy: the 42 SNIRF files kept a leftover date value (year and month, day set to 01) in unused bytes that no SNIRF field refers to; it was overwritten with 1 January of the recording year. One byte per file changed; every data set, group, signal, event and metadata field is identical to 1.0.17.
+  - derivatives/fnirs-montage/, code/qc/README, code/processing/config.py, code/conversion/run.sh: internal wording replaced by plain descriptions; no value changed.
+  - derivatives/neuralreport/ regenerated.
+
 1.0.17	2026-12-25
   - README and code/README: the conversion code is described as a record, not as re-runnable from this copy, because two input records and the converter configuration file are not included. Recordings, events and sidecars are unchanged.
 
