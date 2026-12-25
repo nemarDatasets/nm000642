@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "raw fNIRs data for in processing online rumors",
-  "description": "This dataset contains raw continuous-wave fNIRS recordings from 42 adults who judged the authenticity of online rumors carrying fact-checker labels. A block design presented true and false information items while activity over bilateral prefrontal cortex was recorded with a NIRx NIRSport 2 system (8 sources, 8 detectors, 23 channels, 760/850 nm). The data are a BIDS-NIRS (SNIRF) conversion of a public Science Data Bank release and support research on authority reliance versus deliberative assessment in rumor processing.",
-  "methods_description": "Participants judged the authenticity of fact-checker-labelled information in a block design, with each item presented for 5 s. fNIRS was recorded with a NIRSport 2 (8 sources, 8 detectors, 23 channels, 30 mm separation, 760/850 nm, about 10.17 Hz) over bilateral prefrontal cortex, placed according to the 10-20 system with reference to Fpz. Note: the deposit's metadata lists the manufacturer as NIRx Medizintechnik GmbH, while the associated paper names Nanjing Jian Chuang Technology Co., Ltd. The data were kept as deposited, and this disagreement is not resolved.",
+  "description": "This dataset contains raw functional near-infrared spectroscopy (fNIRS) recordings from 42 healthy adults who judged the authenticity of online rumors carrying fact-checker labels. Data were acquired with a NIRx NIRSport 2 system (760/850 nm) over bilateral prefrontal cortex using a block design, and are converted to BIDS-NIRS in SNIRF format. It supports investigation of authority reliance versus deliberative assessment in rumor processing. The associated paper is by Cheng, Yang and Ding (2026, Frontiers in Human Neuroscience). The dataset authorship follows the Science Data Bank deposit, which credits only Yi Ding (Ding Yi, corresponding author of the paper) as creator; the co-authors of the paper (Cheng S, Yang X) are not listed as creators of the deposit.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRSport 2 (8 sources, 8 detectors, 23 channels, 30 mm separation, about 10.17 Hz, wavelengths 760 and 850 nm) over bilateral prefrontal cortex, with a montage based on the 10-20 system. Participants judged the authenticity of fact-checker-labelled information items in a block design, with each item presented for 5 s.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,20 +20,17 @@
       "term": "misinformation"
     },
     {
+      "term": "fact-checking"
+    },
+    {
       "term": "Prefrontal Cortex",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
+      "term": "Decision Making",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "authenticity judgment"
-    },
-    {
-      "term": "fact-checking"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
     }
   ],
   "related_identifiers": [
@@ -85,22 +82,14 @@
     "1.42 GB (556 files)"
   ],
   "formats": [
-    ".cfg",
-    ".hdr",
     ".json",
-    ".mat",
     ".md",
-    ".nirs",
     ".py",
     ".sh",
     ".snirf",
-    ".tri",
     ".tsv",
     ".txt",
-    ".wl1",
-    ".wl2",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
-  "source_hash": "f0919e6be9bafd0177f3f924e76974ba030225d306f247e2bdb494ccb015c063"
+  "source_hash": "7284baddaaabf5d30fa1f9ff23855b413e4839dbc9f1a05c4f1ef29d9ce3b445"
 }
