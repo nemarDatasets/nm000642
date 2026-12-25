@@ -41,7 +41,7 @@
  "layout_main_share": 1.0,
  "outlier_recordings": [
   {
-   "file": "sub-p020/nirs/sub-p020_task-unknown_nirs.snirf",
+   "file": "sub-p020/nirs/sub-p020_task-rumorjudgment_nirs.snirf",
    "subject": "p020",
    "why": [
     "signal SD outlier (z=4.2)"

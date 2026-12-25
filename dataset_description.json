@@ -4,7 +4,7 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Yi, Ding"
+    "Ding Yi"
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.57760/sciencedb.35305",
@@ -13,22 +13,21 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter",
       "Version": "8f018278cb",
-      "CodeURL": "https://github.com/nemarDatasets/nm000642/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS"
+      "Description": "Conversion of the public release to BIDS-NIRS; the converter is in code/conversion."
     }
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.57760/sciencedb.35305",
-      "URL": "https://www.scidb.cn/detail?dataSetId=da6f0baa34364954b1b606a1a2668240"
+      "URL": "https://doi.org/10.57760/sciencedb.35305",
+      "DOI": "10.57760/sciencedb.35305",
+      "Version": "V1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fnhum.2026.1750499).",
   "EthicsApprovals": [
-    "The study was approved by the Ethics Committee of the Institute of Neuroscience and Cognitive Psychology of Anhui Polytechnic University (AHPU-SEM-2021-002)",
-    "Ethics Committee of the Institute of Neuroscience and Cognitive Psychology of Anhui Polytechnic University (AHPU-SEM-2021-002)"
+    "The study was approved by the Ethics Committee of the Institute of Neuroscience and Cognitive Psychology of Anhui Polytechnic University (AHPU-SEM-2021-002)"
   ],
   "Funding": [
     "National Social Science Fund of China (24BGL148)",
@@ -36,5 +35,5 @@
     "Humanities and Social Science Fund of Ministry of Education of China (No.23YJC630032)",
     "Scientific Research Project of Anhui Universities (No. 2022AH010060, 2023AH030023)"
   ],
-  "Version": "1.0.15"
+  "Version": "1.0.16"
 }

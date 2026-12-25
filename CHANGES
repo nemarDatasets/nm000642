@@ -1,62 +1,69 @@
-1.0.15 2026-11-30
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
+1.0.16	2026-12-25
+  - sourcedata/ removed by NEMAR administration on 2026-12-25, including all MATLAB, ZIP and NIRx native files; the original release stays available from Science Data Bank.
+  - Task label changed from "unknown" to "rumorjudgment", the task described in the associated paper (file names, TaskName, montage tables). Recordings are unchanged.
+  - README rewritten to match the files present; statements about sourcedata/ dropped.
+  - dataset_description.json: creator name as in the source record, source version V1, single ethics statement, public source links only.
+  - code/: local paths and contact addresses replaced by placeholders; run.sh takes the location of the original release as an argument.
+  - derivatives/neuralreport/ added: signal quality report of the 42 recordings.
+
+1.0.15	2026-11-30
   - CHANGES rewritten as a consistent, dated release history; no data changed.
   - README, sourcedata/README, sourcedata/paper/LICENSE.txt and code/README: references to the paper PDF and to the QC plots removed in 1.0.13 dropped; the recording-date wording now matches 1.0.13.
 
-1.0.14 2026-11-29
+1.0.14	2026-11-29
   - README title set to the dataset Name, "raw fNIRs data for in processing online rumors".
 
-1.0.13 2026-11-29
+1.0.13	2026-11-29
   - Privacy: recording dates set to 1 January of the recording year (time of day kept) in the SNIRF files (MeasurementDate; the 42 BIDS recordings and the 46 SNIRF files under sourcedata/) and in the 46 NIRx header files under sourcedata/. Signal data unchanged.
   - Privacy: home-directory paths in 46 recording configuration files (*_config.json) under sourcedata/ replaced by "~".
   - Removed: the PDF copy of the paper under sourcedata/paper/ (the paper stays cited by DOI and its plain text is kept) and the three QC plot images under code/qc/ (the QC tables are kept).
   - Name: the title of the source release, "raw fNIRs data for in processing online rumors", is the dataset Name again (set back on 2026-11-20).
 
-1.0.12 2026-11-18
+1.0.12	2026-11-18
   - sourcedata/LICENCE-source.txt: wording on redistribution corrected; the source licence permits redistribution.
 
-1.0.11 2026-11-18
+1.0.11	2026-11-18
   - LICENSE added with the full licence text; Version field added to dataset_description.json.
 
-1.0.10 2026-11-18
+1.0.10	2026-11-18
   - README and the GeneratedBy description in dataset_description.json: wording on the distribution of this dataset corrected; the source licence permits redistribution.
 
-1.0.9 2026-11-17
+1.0.9	2026-11-17
   - README: outdated note saying that the original files are not included removed (they are under sourcedata/).
 
-1.0.8 2026-11-14
+1.0.8	2026-11-14
   - Name changed to "fNIRS responses while judging the authenticity of online rumors with fact-checker labels in adults (Cheng et al. 2026)"; README title updated to match.
   - GeneratedBy CodeURL now points to the conversion code in code/.
   - Paper DOI badge added to the README.
   - Funding added to dataset_description.json: funders and grant numbers as printed in the associated paper.
 
-1.0.7 2026-11-14
+1.0.7	2026-11-14
   - Privacy: document-author properties that named persons other than the authors replaced by "anonymized" in 1 document under sourcedata/.
 
-1.0.6 2026-11-13
+1.0.6	2026-11-13
   - code/paper_match/: wording of the notes edited; no fact or value changed.
 
-1.0.5 2026-11-12
+1.0.5	2026-11-12
   - task-unknown_events.json: Levels of the trial_type column added.
 
-1.0.4 2026-11-11
+1.0.4	2026-11-11
   - derivatives/fnirs-montage/ added: montage derivative with the optode and channel positions of the recordings (91 files).
 
-1.0.3 2026-11-08
+1.0.3	2026-11-08
   - Comparison with the associated paper (doi:10.3389/fnhum.2026.1750499) added: code/paper_match/ and the README sections "Paper and verification" and "Known issues" (1 difference between the paper and the data; the data were kept).
   - sourcedata/paper/10.3389_fnhum.2026.1750499.txt added: plain text of the paper.
   - dataset_description.json: EthicsApprovals added from the paper.
   - *_nirs.json (42 files): ManufacturersModelName and NIRSPlacementScheme added from the paper; no value read from the data changed.
 
-1.0.2 2026-11-05
+1.0.2	2026-11-05
   - code/processing/ added: one-command fNIRS processing (config.py, fnirs_pipeline.py).
   - Name changed to "fNIRS during evaluation of online rumors in adults (Cheng et al. 2026)"; README title updated to match.
 
-1.0.1 2026-11-05
+1.0.1	2026-11-05
   - sourcedata/doi_10.57760_sciencedb.35305/ added: the 559 files of the original release as downloaded, with a checksum manifest (MANIFEST.tsv); sourcedata/README and sourcedata/LICENCE-source.txt describe origin and licence.
   - code/ added: the conversion code with run.sh to reproduce the conversion, QC results (code/qc/, with three plot images) and review reports.
   - sourcedata/paper/ added: PDF copy of the open-access paper with its licence note (LICENSE.txt).
   - CHANGES added.
 
-1.0.0 2026-11-05
+1.0.0	2026-11-05
   - Initial release: conversion to BIDS (BIDS-NIRS, SNIRF) of the public data release "raw fNIRs data for in processing online rumors" (Science Data Bank, doi:10.57760/sciencedb.35305): 42 participants, one recording each (sub-p001 to sub-p042). The dataset Name is the title of the source release.

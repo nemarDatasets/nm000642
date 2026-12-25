@@ -12,7 +12,7 @@
   "SourceOptodesFile": "sub-p035/nirs/sub-p035_optodes.tsv",
   "SourceCoordsystemFile": "sub-p035/nirs/sub-p035_coordsystem.json",
   "SourceNIRSCoordinateSystem": "Other",
-  "SourceRecording": "sub-p036/nirs/sub-p036_task-unknown_nirs.snirf",
+  "SourceRecording": "sub-p036/nirs/sub-p036_task-rumorjudgment_nirs.snirf",
   "TransformNativeMmToFsaverageMm": [
     [
       0.999998,

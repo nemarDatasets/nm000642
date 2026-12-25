@@ -1,0 +1,14 @@
+# NeuralReport Quality Control & Feasibility Report
+
+Automated signal quality and feasibility summary for `raw fNIRs data for in processing online rumors`.
+
+- **QC Status**: PASSED
+- **Modality**: FNIRS
+- **Tier**: light
+- **NeuralReport Mode**: route_study+validate_study(fnirs)
+- **Subjects Analyzed**: 42
+- **Recordings Loaded**: 42 / 42
+- **Total Recording Duration**: 17.7524 hours
+- **Sampling Frequencies (Hz)**: 10.1725
+- **Channel Counts**: {'min': 46, 'max': 46, 'median': 46.0, 'unique': [46]}
+- **Bad Channel Fraction**: 0.0000

@@ -1,11 +1,12 @@
 # code/ of this NEMAR deposit
 
-- conversion/scripts/: the fnirs_bids converter exactly as it was at commit 8f018278cb (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/doi_10_57760_sciencedb_35305.json when one was used).
+- conversion/scripts/: the fnirs_bids converter as it was at commit 8f018278cb, with local paths and contact addresses replaced by placeholders (the commit that wrote this tree; GeneratedBy in dataset_description.json).
 - conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
-- conversion/run.sh: re-runs the conversion from sourcedata/doi_10.57760_sciencedb.35305/ into a new directory (python + requirements.txt).
+- conversion/run.sh: re-runs the conversion into a new directory (python + requirements.txt). It needs the original release, downloaded separately from https://doi.org/10.57760/sciencedb.35305; the release files are not stored here.
 - pipeline/: gate, load-check, deposit, QC and enrich scripts used for this conversion.
 - review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
 - qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv); see qc/README.
 - processing/: config.py (MNE-BIDS-Pipeline-style settings) + fnirs_pipeline.py: one-command processing into derivatives/.
 - summary.json: conversion summary written by the converter.
 - Left out by the privacy screen (4 files): code/review/doi_10_57760_sciencedb_35305.md (date); code/review/conv_subject_map.tsv (date); code/conversion/inputs/census_measure.json (date); code/conversion/inputs/census_row.json (date)
+- The task label was "unknown" until version 1.0.15 and is "rumorjudgment" since 1.0.16; the logs in review/, paper_match/ and track2/ keep the earlier file names.
