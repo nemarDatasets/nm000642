@@ -32,7 +32,7 @@ Each `*_events.tsv` has 80 events (3360 in total): 16 trigger codes (11 to 18, 2
 
 ## Recording setup
 
-- Device: NIRx NIRSport 2, continuous wave, 760 and 850 nm, sampled at 10.1725 Hz.
+- Device: NIRx NIRSport 2, continuous wave, 760 and 850 nm, sampled at 10.1725 Hz (10.17 Hz in the paper).
 - 8 sources and 8 detectors over bilateral prefrontal cortex, 23 source-detector pairs, 46 channels per recording (type `NIRSCWAMPLITUDE`). The paper gives a source-detector distance of 30 mm and placement by the 10-20 system with a detector at Fpz.
 - The paper names Nanjing Jian Chuang Technology Co., Ltd. as the company for the device; the file headers name NIRx Medizintechnik GmbH, which is used in the sidecars.
 - Channel units are `n/a` because the source files do not state them.

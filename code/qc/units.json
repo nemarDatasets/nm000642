@@ -1,7 +1,7 @@
 {
  "id": "doi_10_57760_sciencedb_35305",
  "qc_version": "qc-1",
- "tree": "/path/to/workspace/fnirs-bids-20261104/work/doi_10_57760_sciencedb_35305/bids",
+ "tree": "/path/to/workspace/fnirs-bids-20261104/workdir/doi_10_57760_sciencedb_35305/bids",
  "n_recordings": 42,
  "n_read": 42,
  "read_errors": [],

@@ -1,7 +1,7 @@
 # Review packet: doi_10_57760_sciencedb_35305
 
 - cid: doi:10.57760/sciencedb.35305 | family: snirf | census format: nirs; nirx; snirf | device: NIRx | licence: CC-BY-4.0 | census hours 17.75 | census participants 42
-- BIDS tree: /path/to/workspace/fnirs-bids-20261104/work/doi_10_57760_sciencedb_35305/bids
+- BIDS tree: /path/to/workspace/fnirs-bids-20261104/workdir/doi_10_57760_sciencedb_35305/bids
 - converter snapshot: /path/to/workspace/fnirs-bids-20261104/code/8f018278cb/scripts/fnirs_bids (commit 8f018278cb)
 - dataset config: none (template defaults)
 
