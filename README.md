@@ -50,7 +50,7 @@ Each `*_events.tsv` has 80 events (3360 in total): 16 trigger codes (11 to 18, 2
 - `task-rumorjudgment_events.json`: description of the events columns.
 - `derivatives/fnirs-montage/`: optode and channel positions in fsaverage space.
 - `derivatives/neuralreport/`: automated signal quality report.
-- `code/`: converter, processing example and quality check tables; see `code/README`. Re-running the conversion needs a separate download of the original release.
+- `code/`: converter, processing example and quality check tables; see `code/README`. The converter is kept as a record of how the files were made; it cannot be re-run from this copy alone, because two of its input records and its configuration file are not included.
 
 ## Ethics
 

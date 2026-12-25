@@ -1,8 +1,8 @@
 # code/ of this NEMAR deposit
 
 - conversion/scripts/: the fnirs_bids converter as it was at commit 8f018278cb, with local paths and contact addresses replaced by placeholders (the commit that wrote this tree; GeneratedBy in dataset_description.json).
-- conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
-- conversion/run.sh: re-runs the conversion into a new directory (python + requirements.txt). It needs the original release, downloaded separately from https://doi.org/10.57760/sciencedb.35305; the release files are not stored here.
+- conversion/inputs/: plan_row.json, one of the three input records the converter reads for this dataset. The other two (census_row.json, census_measure.json) contain dates and are not included.
+- conversion/run.sh, conversion/reproduce.py: the commands used to run the conversion, kept as documentation. They do not run from this copy alone: they need the two input records named above, the converter configuration file (fnirs_bids/configs/) and the original release (https://doi.org/10.57760/sciencedb.35305), none of which are stored here.
 - pipeline/: gate, load-check, deposit, QC and enrich scripts used for this conversion.
 - review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
 - qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv); see qc/README.

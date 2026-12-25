@@ -1,3 +1,6 @@
+1.0.17	2026-12-25
+  - README and code/README: the conversion code is described as a record, not as re-runnable from this copy, because two input records and the converter configuration file are not included. Recordings, events and sidecars are unchanged.
+
 1.0.16	2026-12-25
   - Original source files removed by NEMAR administration on 2026-12-25, including all MATLAB, ZIP and NIRx native files; the original release stays available from Science Data Bank.
   - Task label changed from "unknown" to "rumorjudgment", the task described in the associated paper (file names, TaskName, montage tables). Recordings are unchanged.
