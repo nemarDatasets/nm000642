@@ -41,7 +41,7 @@ Each `*_events.tsv` has 80 events (3360 in total): 16 trigger codes (11 to 18, 2
 ## Conversion
 
 - The signals were not filtered, resampled, cropped or rescaled. Samples, time vector and channel list of every output file were compared with the source file and are equal.
-- In the SNIRF metadata, the subject identifier was set to the BIDS label, the measurement date was set to 1 January of the recording year, and tags outside a technical list were dropped. The time of day is kept. Version 1.0.18 also removed a leftover copy of the earlier date value (year and month) from unused bytes in each file.
+- In the SNIRF metadata, the subject identifier was set to the BIDS label, the measurement date was set to the fixed anonymized placeholder `1985-01-01` (`MeasurementTime` `00:00:00`). The time of day is set to `00:00:00`. Version 1.0.18 also removed a leftover copy of the earlier date value (year and month) from unused bytes in each file.
 - Subject labels are `sub-p001` to `sub-p042` and are not the folder names of the release.
 
 ## File organization

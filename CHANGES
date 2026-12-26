@@ -1,3 +1,5 @@
+1.0.20	2026-12-26
+	- Updated README conversion section to state MeasurementDate 1985-01-01 and MeasurementTime 00:00:00; signals, time vectors, channels, and events were preserved unchanged during the 42-file HDF5 repack.
 1.0.19	2026-12-26
 	- Rebuilt all 42 SNIRF files into clean HDF5 setting MeasurementDate to 1985-01-01 and MeasurementTime to 00:00:00 with zero residual dates or times, and regenerated regular-Git derivatives/neuralreport QC.
 1.0.18	2026-12-25
