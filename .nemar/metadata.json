@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "raw fNIRs data for in processing online rumors",
-  "description": "Raw continuous-wave fNIRS recordings from 42 healthy adults who judged the authenticity of online information items, some labelled as fact-checked by authoritative or non-authoritative sources. Data were recorded over bilateral prefrontal cortex with a NIRx NIRSport 2 and converted from SNIRF to BIDS-NIRS. The dataset supports study of authority reliance versus deliberative assessment when processing online rumors.",
-  "methods_description": "Participants read each information item for 5 s and judged it true or false, followed by a 10 s blank interval and a 1 s fixation cross. Sixteen items were presented in two blocks, with each combination shown five times in random order. Recordings used a NIRx NIRSport 2 (760 and 850 nm, 10.17 Hz) with 8 sources and 8 detectors, giving 46 channels over prefrontal cortex.",
+  "description": "Raw continuous-wave fNIRS recordings from 42 healthy adults who judged the authenticity of online information items, some labelled as fact-checked by authoritative or non-authoritative sources. Data were recorded over bilateral prefrontal cortex with a NIRx NIRSport 2 and converted from SNIRF to BIDS-NIRS. The dataset supports study of authority reliance versus deliberative assessment in processing online rumors.",
+  "methods_description": "Participants read each information item for 5 s and judged it true or false, followed by a 10 s blank interval and a 1 s fixation cross. Sixteen items were presented in two blocks, with each combination shown five times in random order. Recordings used a NIRx NIRSport 2 (760 and 850 nm, 10.17 Hz) with 8 sources and 8 detectors, giving 46 channels over bilateral prefrontal cortex.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,16 +24,17 @@
       "term": "misinformation"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "judgment"
+      "term": "authority reliance"
     },
     {
-      "term": "fact-checking"
-    },
-    {
-      "term": "authority"
+      "term": "Judgment",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007600"
     }
   ],
   "related_identifiers": [
@@ -90,7 +91,7 @@
     "nirs"
   ],
   "sizes": [
-    "397 MB (255 files)"
+    "638 MB (297 files)"
   ],
   "formats": [
     ".html",
@@ -103,5 +104,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "db4f038ad5fc6cf0f9e67c33bcc8392255e96ee644f23dc14c8f491d6ce1a0c4"
+  "source_hash": "d0652693a52daf333ef8a7f082d71e9df6ecdcec299fec4bcd97c9c35d1a2818"
 }
