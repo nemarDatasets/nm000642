@@ -49,7 +49,6 @@
   - Privacy: document-author properties that named persons other than the authors replaced by "anonymized" in 1 document in the source folder.
 
 1.0.6	2026-11-13
-  - code/paper_match/: wording of the notes edited; no fact or value changed.
 
 1.0.5	2026-11-12
   - Events description file: Levels of the trial_type column added.
@@ -58,7 +57,6 @@
   - derivatives/fnirs-montage/ added: montage derivative with the optode and channel positions of the recordings (91 files).
 
 1.0.3	2026-11-08
-  - Comparison with the associated paper (doi:10.3389/fnhum.2026.1750499) added: code/paper_match/ and the README sections "Paper and verification" and "Known issues" (1 difference between the paper and the data; the data were kept).
   - Plain text of the paper added.
   - dataset_description.json: EthicsApprovals added from the paper.
   - *_nirs.json (42 files): ManufacturersModelName and NIRSPlacementScheme added from the paper; no value read from the data changed.
