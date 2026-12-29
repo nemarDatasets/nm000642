@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "raw fNIRs data for in processing online rumors",
-  "description": "Raw continuous-wave fNIRS recordings from 42 healthy adults who judged the authenticity of online information items, some labelled as fact-checked by authoritative or non-authoritative sources. Data were acquired over bilateral prefrontal cortex with a NIRx NIRSport 2 and converted from SNIRF to BIDS-NIRS. The dataset supports investigation of authority reliance versus deliberative assessment in processing online rumors.",
-  "methods_description": "Recordings used a NIRx NIRSport 2 continuous-wave system (760 and 850 nm, about 10.17 Hz) with 8 sources and 8 detectors over bilateral prefrontal cortex, forming 23 source-detector pairs (46 channels, one per wavelength per pair) at 30 mm source-detector distance. Participants read each item for 5 s and judged it true or false, followed by a 10 s blank interval and a 1 s fixation cross. Sixteen items were presented in two blocks of 8 items (4 true, 4 false each). Each unique item/label combination was presented five times in random order within its block.",
+  "description": "Raw continuous-wave fNIRS recordings from 42 healthy adults who judged the authenticity of online information items, some labelled as fact-checked by authoritative or non-authoritative sources. Data were collected over bilateral prefrontal cortex with 46 channels per recording and converted from SNIRF to BIDS-NIRS. The dataset supports study of authority reliance versus deliberative assessment in processing online rumors.",
+  "methods_description": "Recordings used a NIRx NIRSport 2 continuous-wave system (760 and 850 nm, about 10.17 Hz) with 8 sources and 8 detectors over prefrontal cortex (23 source-detector pairs, 46 channels, 30 mm separation). Participants viewed each information item for 5 s and judged it true or false, followed by a 10 s blank interval and a 1 s fixation cross. 16 items were presented in two blocks, each combination five times in random order.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,19 +14,15 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013999"
     },
     {
       "term": "online rumors"
     },
     {
       "term": "misinformation"
-    },
-    {
-      "term": "fact-checking"
-    },
-    {
-      "term": "authority reliance"
     },
     {
       "term": "Prefrontal Cortex",
@@ -37,6 +33,9 @@
       "term": "Judgment",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D007600"
+    },
+    {
+      "term": "fact-checking"
     }
   ],
   "related_identifiers": [
@@ -93,7 +92,7 @@
     "nirs"
   ],
   "sizes": [
-    "638 MB (297 files)"
+    "241 MB (43 files)"
   ],
   "formats": [
     ".html",
@@ -106,5 +105,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "ddd07b72609af94040689d9eebda98b6da33566cc2f35afe87a175e6140dc1b7"
+  "source_hash": "83f04a4268c7fa58fdc4f27a16bc8cac94e67530238b7a9ebd3044fe90068cec"
 }
