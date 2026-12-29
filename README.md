@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000642-blue)](https://doi.org/10.82901/nemar.nm000642)
+
 # raw fNIRs data for in processing online rumors
 
 Raw continuous-wave fNIRS recordings of 42 healthy adults who judged the authenticity of online information items, some of them labelled by third-party fact-checkers, converted from SNIRF to BIDS-NIRS. 42 participants, 42 SNIRF recordings (one per participant, no sessions), 17.75 hours in total.
