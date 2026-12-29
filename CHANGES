@@ -1,4 +1,5 @@
 1.0.20	2026-12-26
+  - Marked 25 dark channel rows without a heartbeat bad in 13 recordings; README describes them (2026-12-29). No recording changed.
   - Wording on subject labels and source files; this history shortened (2026-12-28).
   - README conversion section matches the placeholders; signals, time vectors, channels and events unchanged by the repack of 42 files.
 
