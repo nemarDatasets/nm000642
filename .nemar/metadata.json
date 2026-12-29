@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "raw fNIRs data for in processing online rumors",
-  "description": "Raw continuous-wave fNIRS recordings from 42 healthy adults who judged the authenticity of online information items, some labelled as fact-checked by authoritative or non-authoritative sources. Data were collected over bilateral prefrontal cortex with 46 channels per recording and converted from SNIRF to BIDS-NIRS. The dataset supports study of authority reliance versus deliberative assessment in processing online rumors.",
-  "methods_description": "Recordings used a NIRx NIRSport 2 continuous-wave system (760 and 850 nm, about 10.17 Hz) with 8 sources and 8 detectors over prefrontal cortex (23 source-detector pairs, 46 channels, 30 mm separation). Participants viewed each information item for 5 s and judged it true or false, followed by a 10 s blank interval and a 1 s fixation cross. 16 items were presented in two blocks, each combination five times in random order.",
+  "description": "Raw continuous-wave fNIRS recordings from 42 healthy adults who judged the authenticity of online information items, some labelled as checked by authoritative or non-authoritative fact-checking sources. Data were acquired with a NIRx NIRSport 2 over bilateral prefrontal cortex (46 channels) and converted from SNIRF to BIDS-NIRS. The dataset supports research on how people process online rumors, including reliance on authority versus deliberative assessment.",
+  "methods_description": "Participants read each information item for 5 s and judged it true or false by key press (0 = true, 1 = false), followed by a 10 s blank interval and a 1 s fixation cross. Sixteen items were presented in two blocks of eight items (4 true and 4 false each; in block 2 the items were labelled as checked by an authoritative or non-authoritative source). Each unique combination was presented five times in random order within its block. Recordings used a NIRx NIRSport 2 (760 and 850 nm, about 10.17 Hz) with 8 sources and 8 detectors over bilateral prefrontal cortex, 23 source-detector pairs at 30 mm (46 channels), placed according to the 10-20 system.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,9 +14,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013999"
+      "term": "functional near-infrared spectroscopy"
     },
     {
       "term": "online rumors"
@@ -25,17 +23,19 @@
       "term": "misinformation"
     },
     {
-      "term": "Prefrontal Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+      "term": "prefrontal cortex"
     },
     {
-      "term": "Judgment",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007600"
+      "term": "authority reliance"
+    },
+    {
+      "term": "judgment"
     },
     {
       "term": "fact-checking"
+    },
+    {
+      "term": "decision making"
     }
   ],
   "related_identifiers": [
@@ -105,5 +105,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "83f04a4268c7fa58fdc4f27a16bc8cac94e67530238b7a9ebd3044fe90068cec"
+  "source_hash": "dae73cda07ceedf3e9ade3688fc42c6d3f930bf422ea13ae36bd417d01789863"
 }
